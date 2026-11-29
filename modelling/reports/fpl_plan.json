@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:34:05+00:00",
+ "generated_at": "2026-11-29T14:35:30+00:00",
  "gameweek": 13,
  "deadline": "2026-12-01T18:30:00Z",
  "gameweeks": [
@@ -20,22 +20,22 @@
  "free_transfers_source": "estimate",
  "plans": {
   "transfers": {
-   "next_gw_points": 55.21,
-   "bench_points": 12.87,
-   "captain_points": 5.75,
-   "horizon_value": 275.53,
+   "next_gw_points": 54.54,
+   "bench_points": 13.4,
+   "captain_points": 5.65,
+   "horizon_value": 279.05,
    "hits": 0,
    "transfers_in": [
     "Gabriel",
-    "Rudoni",
+    "Tavernier",
     "Tzolakis",
     "Barnes"
    ],
    "transfers_out": [
     "Raya",
-    "Mbeumo",
-    "Lacey",
-    "Hall"
+    "Giles",
+    "B.Fernandes",
+    "Lacey"
    ],
    "players": [
     {
@@ -73,13 +73,30 @@
      ]
     },
     {
+     "id": 68,
+     "name": "Tavernier",
+     "club": "BOU",
+     "position": "MID",
+     "price": 6.8,
+     "next_points": 4.66,
+     "horizon_points": 23.14,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": true,
+     "opponents": [
+      "BHA (H)"
+     ]
+    },
+    {
      "id": 115,
      "name": "De Cuyper",
      "club": "BHA",
      "position": "DEF",
      "price": 5.3,
-     "next_points": 3.81,
-     "horizon_points": 23.31,
+     "next_points": 3.86,
+     "horizon_points": 23.62,
      "start": false,
      "captain": false,
      "vice": false,
@@ -95,8 +112,8 @@
      "club": "BHA",
      "position": "MID",
      "price": 6.2,
-     "next_points": 4.03,
-     "horizon_points": 22.65,
+     "next_points": 4.08,
+     "horizon_points": 22.94,
      "start": true,
      "captain": false,
      "vice": false,
@@ -113,31 +130,14 @@
      "position": "MID",
      "price": 8.0,
      "next_points": 5.65,
-     "horizon_points": 24.84,
-     "start": true,
-     "captain": false,
-     "vice": true,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "CRY (H)"
-     ]
-    },
-    {
-     "id": 183,
-     "name": "Rudoni",
-     "club": "COV",
-     "position": "MID",
-     "price": 5.0,
-     "next_points": 5.75,
-     "horizon_points": 22.35,
+     "horizon_points": 24.85,
      "start": true,
      "captain": true,
      "vice": false,
      "bench_order": 0,
-     "transfer_in": true,
+     "transfer_in": false,
      "opponents": [
-      "IPS (H)"
+      "CRY (H)"
      ]
     },
     {
@@ -146,8 +146,8 @@
      "club": "EVE",
      "position": "FWD",
      "price": 5.7,
-     "next_points": 4.19,
-     "horizon_points": 21.21,
+     "next_points": 4.33,
+     "horizon_points": 21.91,
      "start": true,
      "captain": false,
      "vice": false,
@@ -180,29 +180,12 @@
      "club": "HUL",
      "position": "DEF",
      "price": 4.2,
-     "next_points": 4.0,
-     "horizon_points": 17.1,
+     "next_points": 4.07,
+     "horizon_points": 17.36,
      "start": true,
      "captain": false,
      "vice": false,
      "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "NFO (H)"
-     ]
-    },
-    {
-     "id": 282,
-     "name": "Giles",
-     "club": "HUL",
-     "position": "DEF",
-     "price": 4.0,
-     "next_points": 2.95,
-     "horizon_points": 12.57,
-     "start": false,
-     "captain": false,
-     "vice": false,
-     "bench_order": 4,
      "transfer_in": false,
      "opponents": [
       "NFO (H)"
@@ -243,13 +226,13 @@
      ]
     },
     {
-     "id": 426,
-     "name": "B.Fernandes",
+     "id": 427,
+     "name": "Mbeumo",
      "club": "MUN",
      "position": "MID",
-     "price": 11.6,
-     "next_points": 4.54,
-     "horizon_points": 23.54,
+     "price": 7.8,
+     "next_points": 4.34,
+     "horizon_points": 22.46,
      "start": true,
      "captain": false,
      "vice": false,
@@ -260,16 +243,33 @@
      ]
     },
     {
+     "id": 449,
+     "name": "Hall",
+     "club": "NEW",
+     "position": "DEF",
+     "price": 5.1,
+     "next_points": 3.55,
+     "horizon_points": 17.1,
+     "start": false,
+     "captain": false,
+     "vice": false,
+     "bench_order": 3,
+     "transfer_in": false,
+     "opponents": [
+      "MUN (H)"
+     ]
+    },
+    {
      "id": 453,
      "name": "Barnes",
      "club": "NEW",
      "position": "MID",
      "price": 6.0,
-     "next_points": 4.68,
-     "horizon_points": 22.0,
+     "next_points": 5.14,
+     "horizon_points": 24.07,
      "start": true,
      "captain": false,
-     "vice": false,
+     "vice": true,
      "bench_order": 0,
      "transfer_in": true,
      "opponents": [
@@ -282,12 +282,12 @@
      "club": "NEW",
      "position": "FWD",
      "price": 5.8,
-     "next_points": 3.49,
-     "horizon_points": 16.27,
+     "next_points": 3.37,
+     "horizon_points": 15.72,
      "start": false,
      "captain": false,
      "vice": false,
-     "bench_order": 3,
+     "bench_order": 4,
      "transfer_in": false,
      "opponents": [
       "MUN (H)"
@@ -296,10 +296,10 @@
    ]
   },
   "wildcard": {
-   "next_gw_points": 54.76,
-   "bench_points": 12.4,
-   "captain_points": 5.75,
-   "horizon_value": 276.49,
+   "next_gw_points": 54.58,
+   "bench_points": 13.61,
+   "captain_points": 5.65,
+   "horizon_value": 280.0,
    "hits": 0,
    "transfers_in": [],
    "transfers_out": [],
@@ -329,10 +329,10 @@
      "price": 5.9,
      "next_points": 3.86,
      "horizon_points": 21.57,
-     "start": true,
+     "start": false,
      "captain": false,
      "vice": false,
-     "bench_order": 0,
+     "bench_order": 2,
      "transfer_in": false,
      "opponents": [
       "BRE (A)"
@@ -345,7 +345,7 @@
      "position": "MID",
      "price": 6.7,
      "next_points": 4.13,
-     "horizon_points": 22.55,
+     "horizon_points": 22.56,
      "start": true,
      "captain": false,
      "vice": false,
@@ -361,8 +361,8 @@
      "club": "BOU",
      "position": "MID",
      "price": 6.8,
-     "next_points": 4.53,
-     "horizon_points": 22.52,
+     "next_points": 4.66,
+     "horizon_points": 23.14,
      "start": true,
      "captain": false,
      "vice": false,
@@ -395,12 +395,12 @@
      "club": "BHA",
      "position": "DEF",
      "price": 5.6,
-     "next_points": 3.81,
-     "horizon_points": 23.31,
+     "next_points": 3.86,
+     "horizon_points": 23.62,
      "start": false,
      "captain": false,
      "vice": false,
-     "bench_order": 2,
+     "bench_order": 3,
      "transfer_in": false,
      "opponents": [
       "BOU (A)"
@@ -412,8 +412,8 @@
      "club": "BHA",
      "position": "MID",
      "price": 6.4,
-     "next_points": 4.03,
-     "horizon_points": 22.65,
+     "next_points": 4.08,
+     "horizon_points": 22.94,
      "start": true,
      "captain": false,
      "vice": false,
@@ -430,31 +430,14 @@
      "position": "MID",
      "price": 8.3,
      "next_points": 5.65,
-     "horizon_points": 24.84,
-     "start": true,
-     "captain": false,
-     "vice": true,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "CRY (H)"
-     ]
-    },
-    {
-     "id": 183,
-     "name": "Rudoni",
-     "club": "COV",
-     "position": "MID",
-     "price": 5.0,
-     "next_points": 5.75,
-     "horizon_points": 22.35,
+     "horizon_points": 24.85,
      "start": true,
      "captain": true,
      "vice": false,
      "bench_order": 0,
      "transfer_in": false,
      "opponents": [
-      "IPS (H)"
+      "CRY (H)"
      ]
     },
     {
@@ -463,223 +446,8 @@
      "club": "EVE",
      "position": "FWD",
      "price": 5.7,
-     "next_points": 4.19,
-     "horizon_points": 21.21,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "AVL (A)"
-     ]
-    },
-    {
-     "id": 572,
-     "name": "Tzolakis",
-     "club": "HUL",
-     "position": "GKP",
-     "price": 4.7,
-     "next_points": 3.65,
-     "horizon_points": 15.44,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "NFO (H)"
-     ]
-    },
-    {
-     "id": 330,
-     "name": "Bogle",
-     "club": "LEE",
-     "position": "DEF",
-     "price": 4.9,
-     "next_points": 2.75,
-     "horizon_points": 19.13,
-     "start": false,
-     "captain": false,
-     "vice": false,
-     "bench_order": 4,
-     "transfer_in": false,
-     "opponents": [
-      "MCI (A)"
-     ]
-    },
-    {
-     "id": 346,
-     "name": "Calvert-Lewin",
-     "club": "LEE",
-     "position": "FWD",
-     "price": 6.1,
-     "next_points": 3.33,
-     "horizon_points": 20.04,
-     "start": false,
-     "captain": false,
-     "vice": false,
-     "bench_order": 3,
-     "transfer_in": false,
-     "opponents": [
-      "MCI (A)"
-     ]
-    },
-    {
-     "id": 390,
-     "name": "R\u00faben",
-     "club": "MCI",
-     "position": "DEF",
-     "price": 5.5,
-     "next_points": 4.11,
-     "horizon_points": 18.93,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "LEE (H)"
-     ]
-    },
-    {
-     "id": 411,
-     "name": "Haaland",
-     "club": "MCI",
-     "position": "FWD",
-     "price": 15.7,
-     "next_points": 4.92,
-     "horizon_points": 24.51,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "LEE (H)"
-     ]
-    }
-   ]
-  },
-  "freehit": {
-   "next_gw_points": 56.4,
-   "bench_points": 14.69,
-   "captain_points": 5.75,
-   "horizon_value": 261.9,
-   "hits": 0,
-   "transfers_in": [],
-   "transfers_out": [],
-   "players": [
-    {
-     "id": 4,
-     "name": "Gabriel",
-     "club": "ARS",
-     "position": "DEF",
-     "price": 8.1,
-     "next_points": 4.19,
-     "horizon_points": 23.35,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "BRE (A)"
-     ]
-    },
-    {
-     "id": 68,
-     "name": "Tavernier",
-     "club": "BOU",
-     "position": "MID",
-     "price": 6.8,
-     "next_points": 4.53,
-     "horizon_points": 22.52,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "BHA (H)"
-     ]
-    },
-    {
-     "id": 40,
-     "name": "Rogers",
-     "club": "CHE",
-     "position": "MID",
-     "price": 8.3,
-     "next_points": 5.65,
-     "horizon_points": 24.84,
-     "start": true,
-     "captain": false,
-     "vice": true,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "CRY (H)"
-     ]
-    },
-    {
-     "id": 154,
-     "name": "Palmer",
-     "club": "CHE",
-     "position": "MID",
-     "price": 9.7,
-     "next_points": 4.86,
-     "horizon_points": 21.58,
-     "start": true,
-     "captain": false,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "CRY (H)"
-     ]
-    },
-    {
-     "id": 176,
-     "name": "Dasilva",
-     "club": "COV",
-     "position": "DEF",
-     "price": 4.0,
-     "next_points": 3.47,
-     "horizon_points": 12.49,
-     "start": false,
-     "captain": false,
-     "vice": false,
-     "bench_order": 4,
-     "transfer_in": false,
-     "opponents": [
-      "IPS (H)"
-     ]
-    },
-    {
-     "id": 183,
-     "name": "Rudoni",
-     "club": "COV",
-     "position": "MID",
-     "price": 5.0,
-     "next_points": 5.75,
-     "horizon_points": 22.35,
-     "start": true,
-     "captain": true,
-     "vice": false,
-     "bench_order": 0,
-     "transfer_in": false,
-     "opponents": [
-      "IPS (H)"
-     ]
-    },
-    {
-     "id": 249,
-     "name": "Barry",
-     "club": "EVE",
-     "position": "FWD",
-     "price": 5.7,
-     "next_points": 4.19,
-     "horizon_points": 21.21,
+     "next_points": 4.33,
+     "horizon_points": 21.91,
      "start": true,
      "captain": false,
      "vice": false,
@@ -695,29 +463,12 @@
      "club": "HUL",
      "position": "DEF",
      "price": 4.2,
-     "next_points": 4.0,
-     "horizon_points": 17.1,
-     "start": false,
+     "next_points": 4.07,
+     "horizon_points": 17.36,
+     "start": true,
      "captain": false,
      "vice": false,
-     "bench_order": 2,
-     "transfer_in": false,
-     "opponents": [
-      "NFO (H)"
-     ]
-    },
-    {
-     "id": 295,
-     "name": "McBurnie",
-     "club": "HUL",
-     "position": "FWD",
-     "price": 5.5,
-     "next_points": 3.6,
-     "horizon_points": 17.24,
-     "start": false,
-     "captain": false,
-     "vice": false,
-     "bench_order": 3,
+     "bench_order": 0,
      "transfer_in": false,
      "opponents": [
       "NFO (H)"
@@ -741,20 +492,20 @@
      ]
     },
     {
-     "id": 350,
-     "name": "A.Becker",
-     "club": "LIV",
-     "position": "GKP",
-     "price": 5.5,
-     "next_points": 3.62,
-     "horizon_points": 15.24,
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "club": "LEE",
+     "position": "FWD",
+     "price": 6.1,
+     "next_points": 3.38,
+     "horizon_points": 20.21,
      "start": false,
      "captain": false,
      "vice": false,
-     "bench_order": 1,
+     "bench_order": 4,
      "transfer_in": false,
      "opponents": [
-      "SUN (H)"
+      "MCI (A)"
      ]
     },
     {
@@ -797,8 +548,257 @@
      "club": "NEW",
      "position": "MID",
      "price": 6.0,
-     "next_points": 4.68,
-     "horizon_points": 22.0,
+     "next_points": 5.14,
+     "horizon_points": 24.07,
+     "start": true,
+     "captain": false,
+     "vice": true,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "MUN (H)"
+     ]
+    }
+   ]
+  },
+  "freehit": {
+   "next_gw_points": 57.02,
+   "bench_points": 15.39,
+   "captain_points": 5.7,
+   "horizon_value": 259.08,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "players": [
+    {
+     "id": 68,
+     "name": "Tavernier",
+     "club": "BOU",
+     "position": "MID",
+     "price": 6.8,
+     "next_points": 4.66,
+     "horizon_points": 23.14,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "BHA (H)"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "Rogers",
+     "club": "CHE",
+     "position": "MID",
+     "price": 8.3,
+     "next_points": 5.65,
+     "horizon_points": 24.85,
+     "start": true,
+     "captain": false,
+     "vice": true,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "CRY (H)"
+     ]
+    },
+    {
+     "id": 154,
+     "name": "Palmer",
+     "club": "CHE",
+     "position": "MID",
+     "price": 9.7,
+     "next_points": 4.87,
+     "horizon_points": 21.61,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "CRY (H)"
+     ]
+    },
+    {
+     "id": 176,
+     "name": "Dasilva",
+     "club": "COV",
+     "position": "DEF",
+     "price": 4.0,
+     "next_points": 3.63,
+     "horizon_points": 13.11,
+     "start": false,
+     "captain": false,
+     "vice": false,
+     "bench_order": 4,
+     "transfer_in": false,
+     "opponents": [
+      "IPS (H)"
+     ]
+    },
+    {
+     "id": 183,
+     "name": "Rudoni",
+     "club": "COV",
+     "position": "MID",
+     "price": 5.0,
+     "next_points": 5.7,
+     "horizon_points": 22.37,
+     "start": true,
+     "captain": true,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "IPS (H)"
+     ]
+    },
+    {
+     "id": 249,
+     "name": "Barry",
+     "club": "EVE",
+     "position": "FWD",
+     "price": 5.7,
+     "next_points": 4.33,
+     "horizon_points": 21.91,
+     "start": false,
+     "captain": false,
+     "vice": false,
+     "bench_order": 2,
+     "transfer_in": false,
+     "opponents": [
+      "AVL (A)"
+     ]
+    },
+    {
+     "id": 279,
+     "name": "Ajayi",
+     "club": "HUL",
+     "position": "DEF",
+     "price": 4.2,
+     "next_points": 4.07,
+     "horizon_points": 17.36,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "NFO (H)"
+     ]
+    },
+    {
+     "id": 572,
+     "name": "Tzolakis",
+     "club": "HUL",
+     "position": "GKP",
+     "price": 4.7,
+     "next_points": 3.65,
+     "horizon_points": 15.44,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "NFO (H)"
+     ]
+    },
+    {
+     "id": 362,
+     "name": "Jacquet",
+     "club": "LIV",
+     "position": "DEF",
+     "price": 5.1,
+     "next_points": 4.04,
+     "horizon_points": 17.16,
+     "start": false,
+     "captain": false,
+     "vice": false,
+     "bench_order": 3,
+     "transfer_in": false,
+     "opponents": [
+      "SUN (H)"
+     ]
+    },
+    {
+     "id": 379,
+     "name": "Isak",
+     "club": "LIV",
+     "position": "FWD",
+     "price": 9.4,
+     "next_points": 4.42,
+     "horizon_points": 21.05,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "SUN (H)"
+     ]
+    },
+    {
+     "id": 384,
+     "name": "Donnarumma",
+     "club": "MCI",
+     "position": "GKP",
+     "price": 5.4,
+     "next_points": 3.39,
+     "horizon_points": 15.34,
+     "start": false,
+     "captain": false,
+     "vice": false,
+     "bench_order": 1,
+     "transfer_in": false,
+     "opponents": [
+      "LEE (H)"
+     ]
+    },
+    {
+     "id": 390,
+     "name": "R\u00faben",
+     "club": "MCI",
+     "position": "DEF",
+     "price": 5.5,
+     "next_points": 4.11,
+     "horizon_points": 18.93,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "LEE (H)"
+     ]
+    },
+    {
+     "id": 411,
+     "name": "Haaland",
+     "club": "MCI",
+     "position": "FWD",
+     "price": 15.7,
+     "next_points": 4.92,
+     "horizon_points": 24.51,
+     "start": true,
+     "captain": false,
+     "vice": false,
+     "bench_order": 0,
+     "transfer_in": false,
+     "opponents": [
+      "LEE (H)"
+     ]
+    },
+    {
+     "id": 453,
+     "name": "Barnes",
+     "club": "NEW",
+     "position": "MID",
+     "price": 6.0,
+     "next_points": 5.14,
+     "horizon_points": 24.07,
      "start": true,
      "captain": false,
      "vice": false,
@@ -814,8 +814,8 @@
      "club": "TOT",
      "position": "DEF",
      "price": 5.2,
-     "next_points": 4.12,
-     "horizon_points": 16.61,
+     "next_points": 4.13,
+     "horizon_points": 16.63,
      "start": true,
      "captain": false,
      "vice": false,

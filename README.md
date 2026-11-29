@@ -151,7 +151,7 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-11-28. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-11-29. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -195,15 +195,12 @@ This round: model 0.2354, baseline 0.2042, closing odds 0.2425. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
-Waiting for a result: Nott'm Forest v Chelsea (Fri 27 Nov).
+Waiting for a result: Nott'm Forest v Chelsea (Fri 27 Nov), Ipswich v Aston Villa (Sat 28 Nov), Leeds v Coventry (Sat 28 Nov), Man United v Brentford (Sat 28 Nov).
 
 **Next round: GW 12**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Sat 28 Nov | Ipswich v Aston Villa | 18% / 22% / 59% | Away | 1–1 | 1.1 – 2.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 28 Nov | Leeds v Coventry | 75% / 21% / 4% | Home | 1–0 | 1.7 – 0.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 28 Nov | Man United v Brentford | 43% / 26% / 31% | Home | 1–1 | 1.7 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 29 Nov | Arsenal v Man City | 44% / 30% / 27% | Home | 1–1 | 1.4 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 29 Nov | Brighton v Newcastle | 46% / 25% / 29% | Home | 1–1 | 1.8 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 29 Nov | Crystal Palace v Hull | 25% / 33% / 41% | Away | 0–0 | 0.8 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
