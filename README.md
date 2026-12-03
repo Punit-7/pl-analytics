@@ -151,7 +151,7 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-12-02. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-03. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -196,20 +196,12 @@ This round: model 0.2249, baseline 0.2484, closing odds 0.2420. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
-Waiting for a result: Coventry v Ipswich (Tue 1 Dec).
+Waiting for a result: Coventry v Ipswich (Tue 1 Dec), Aston Villa v Everton (Wed 2 Dec), Bournemouth v Brighton (Wed 2 Dec), Brentford v Arsenal (Wed 2 Dec), Chelsea v Crystal Palace (Wed 2 Dec), Hull v Nott'm Forest (Wed 2 Dec), Liverpool v Sunderland (Wed 2 Dec), Man City v Leeds (Wed 2 Dec), Newcastle v Man United (Wed 2 Dec).
 
 **Next round: GW 13**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Wed 2 Dec | Aston Villa v Everton | 42% / 30% / 27% | Home | 1–1 | 1.3 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Bournemouth v Brighton | 38% / 27% / 35% | Home | 1–1 | 1.5 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Brentford v Arsenal | 21% / 27% / 52% | Away | 1–1 | 0.9 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Chelsea v Crystal Palace | 53% / 25% / 23% | Home | 1–1 | 1.9 – 1.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Hull v Nott'm Forest | 46% / 33% / 21% | Home | 1–0 | 1.2 – 0.7 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Liverpool v Sunderland | 58% / 24% / 17% | Home | 1–1 | 1.9 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Man City v Leeds | 62% / 23% / 15% | Home | 2–0 | 2.0 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 2 Dec | Newcastle v Man United | 42% / 25% / 33% | Home | 1–1 | 1.7 – 1.5 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Thu 3 Dec | Tottenham v Fulham | 37% / 28% / 34% | Home | 1–1 | 1.4 – 1.3 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 <!-- scoreboard:end -->
 
