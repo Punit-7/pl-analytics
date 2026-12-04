@@ -329,17 +329,17 @@ Latest weekly run (updated by the weekly job):
 <!-- status:start -->
 | Item | Value |
 | --- | --- |
-| Live model | `dc-2026-11-26-78dd3802` |
-| Trained on results up to | 2026-11-23 |
-| Data | 2010 matches, latest 3 days old |
-| Predictions published | 270 |
-| Gate | gain 0.0000 is below the required 0.001 |
-| Matches scored so far | 60 |
-| Model RPS | 0.2239 |
-| Bookmaker RPS | 0.2099 |
-| Gap to bookmaker (lower is better) | 0.014 |
-| Headline picks correct | 0.5167 |
-| Calibration error | 0.0588 |
+| Live model | `dc-2026-12-04-78dd3802` |
+| Trained on results up to | 2026-12-02 |
+| Data | 2029 matches, latest 2 days old |
+| Predictions published | 251 |
+| Gate | gain 0.0002 is below the required 0.001 |
+| Matches scored so far | 79 |
+| Model RPS | 0.2145 |
+| Bookmaker RPS | 0.2064 |
+| Gap to bookmaker (lower is better) | 0.0081 |
+| Headline picks correct | 0.519 |
+| Calibration error | 0.0317 |
 <!-- status:end -->
 
 ```
