@@ -1,6 +1,7 @@
 import logging
 from datetime import date
 
+import pandas as pd
 import soccerdata as sd
 
 from data.common.config import Settings
@@ -34,7 +35,18 @@ def run(s: Settings) -> dict:
     log.info("Reading Understat schedule for %d seasons", len(seasons))
 
     us = sd.Understat(leagues="ENG-Premier League", seasons=seasons)
-    schedule = us.read_schedule().reset_index()
+    try:
+        schedule = us.read_schedule().reset_index()
+    except Exception as exc:  # Understat is often down (maintenance page, not JSON)
+        if not (out_dir / "schedule.csv").exists():
+            raise
+        # ponytail: xG stays stale until Understat is back; no retry, the next run refetches
+        log.warning("Understat unavailable (%s); keeping last saved schedule.csv", exc)
+        old = pd.read_csv(out_dir / "schedule.csv", parse_dates=["date"])
+        cutoff = old.loc[old["is_result"].astype(bool), "date"].max()
+        (out_dir / "STALE").write_text(f"{cutoff:%Y-%m-%d}")  # tests skip xG after this date
+        return {"rows": 0, "stale": True}
+    (out_dir / "STALE").unlink(missing_ok=True)
 
     missing = set(KEEP) - set(schedule.columns)
     if missing:

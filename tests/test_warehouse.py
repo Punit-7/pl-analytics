@@ -99,12 +99,15 @@ def test_leicester_2015_16(con):
 def test_xg_joined_for_understat_seasons(con):
     if not S.understat_enabled:
         pytest.skip("Understat disabled in config.toml")
+    # When Understat is down, ingest writes STALE = last date it covered; later matches have no xG yet
+    stale = S.raw / "understat" / "STALE"
+    cutoff = stale.read_text().strip() if stale.exists() else "1900-01-01"
     missing = rows(
         con,
         f"""
         SELECT season, home_team, away_team FROM {FM}
         WHERE CAST(LEFT(season, 4) AS INTEGER) >= {S.understat_first}
-          AND home_xg IS NULL""",
+          AND home_xg IS NULL AND match_date <= DATE '{cutoff}'""",
     )
     assert missing == [], f"check team_names.csv; first gaps: {missing[:5]}"
 
