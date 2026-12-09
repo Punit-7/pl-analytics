@@ -1,17 +1,17 @@
 {
- "run_at": "2026-12-04T06:43:36+00:00",
+ "run_at": "2026-12-09T07:46:31+00:00",
  "data": {
   "season": "2026/27",
-  "n_matches": 2029,
-  "n_current_season": 129,
-  "latest_match_date": "2026-12-02",
-  "days_since_latest": 2,
+  "n_matches": 12844,
+  "n_current_season": 140,
+  "latest_match_date": "2026-12-06",
+  "days_since_latest": 3,
   "stale": false
  },
  "model": {
-  "model_version": "dc-2026-12-04-78dd3802",
-  "fitted_on": "2026-12-04",
-  "trained_through": "2026-12-02",
+  "model_version": "dc-2026-12-09-78dd3802",
+  "fitted_on": "2026-12-09",
+  "trained_through": "2026-12-06",
   "config": {
    "dc_xi": 0.0019,
    "dc_history_days": 1095,
@@ -22,27 +22,27 @@
  },
  "gate": {
   "promoted": false,
-  "reason": "gain 0.0002 is below the required 0.001",
+  "reason": "gain 0.0000 is below the required 0.001",
   "n_matches": 300,
-  "champion_rps": 0.21648,
-  "challenger_rps": 0.21632,
-  "gain": 0.00016,
-  "gain_low_95": -0.0013,
-  "gain_high_95": 0.00165
+  "champion_rps": 0.21326,
+  "challenger_rps": 0.21324,
+  "gain": 2e-05,
+  "gain_low_95": -0.00151,
+  "gain_high_95": 0.00147
  },
  "published": {
-  "n_predictions": 251,
-  "stamp": "20261204T064336Z",
+  "n_predictions": 240,
+  "stamp": "20261209T074631Z",
   "folder": "2026-27"
  },
  "ledger": {
-  "n_scored": 79,
-  "model_rps": 0.2145,
-  "pick_accuracy": 0.519,
-  "calibration_error": 0.0317,
-  "n_with_odds": 79,
-  "model_rps_on_odds_matches": 0.2145,
-  "book_rps": 0.2064,
-  "rps_gap_to_book": 0.0081
+  "n_scored": 90,
+  "model_rps": 0.212,
+  "pick_accuracy": 0.4778,
+  "calibration_error": 0.0471,
+  "n_with_odds": 90,
+  "model_rps_on_odds_matches": 0.212,
+  "book_rps": 0.2097,
+  "rps_gap_to_book": 0.0023
  }
 }
