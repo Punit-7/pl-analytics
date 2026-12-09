@@ -4,6 +4,8 @@ Every Premier League match since 1993/94, loaded by a tested Python pipeline int
 
 ![League table page](docs/league_table.png)
 
+*Screenshots are exported from `analytics/pl_stats_hub.pdf`; data as of 9 December 2026.*
+
 ## What it shows
 
 - **League table**: standings for any season and venue, with form and a cumulative points race for chosen teams.
@@ -70,21 +72,21 @@ Lower is better. The low-score correction made no measurable difference here: pl
 
 ### Season simulation
 
-10,000 simulated seasons, as of 2 October 2026 (five matches played by each team):
+10,000 simulated seasons, as of 9 December 2026 (14 matches played by each team):
 
 | Team | Expected points | Title | Top four | Relegation |
 |---|---|---|---|---|
-| Man City | 80.4 | 53.9% | 99.0% | 0.0% |
-| Arsenal | 79.0 | 42.8% | 98.5% | 0.0% |
-| Liverpool | 64.7 | 2.1% | 58.0% | 0.0% |
-| Brighton | 60.2 | 0.6% | 33.8% | 0.1% |
-| Hull | 58.9 | 0.2% | 25.3% | 0.2% |
+| Arsenal | 80.9 | 79.0% | 99.6% | 0.0% |
+| Man City | 73.0 | 16.9% | 93.7% | 0.0% |
+| Liverpool | 65.6 | 2.2% | 62.1% | 0.0% |
+| Brighton | 63.3 | 1.0% | 50.1% | 0.0% |
+| Brentford | 60.7 | 0.4% | 32.4% | 0.0% |
 | … | | | | |
-| Tottenham | 39.7 | 0.0% | 0.1% | 37.1% |
-| Ipswich | 29.4 | 0.0% | 0.0% | 91.5% |
-| Coventry | 15.2 | 0.0% | 0.0% | 100.0% |
+| Tottenham | 47.9 | 0.0% | 0.6% | 2.2% |
+| Coventry | 35.0 | 0.0% | 0.0% | 62.3% |
+| Ipswich | 29.4 | 0.0% | 0.0% | 90.4% |
 
-Two of the promoted teams (Hull, Coventry) are rated on five matches only, so their numbers are overconfident; see Limits.
+Promoted teams (Hull, Coventry) are rated on only 14 matches, so their numbers are overconfident; see Limits.
 
 Each week's predictions are written to the `predictions` schema and committed to `modelling/predictions/` at least a day before kick-off. A ledger then scores each match's first prediction against the result and the closing odds (`modelling/ledger/`).
 
