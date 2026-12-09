@@ -13,7 +13,7 @@ import pandas as pd
 
 from data.common.config import ROOT, load_settings
 from data.common.logging_setup import setup_logging
-from serving import ledger, registry
+from serving import ledger, readme_sync, registry
 from serving.data import load_results, validate
 from serving.gate import fit, run_gate
 from serving.model_io import save_model
@@ -95,6 +95,7 @@ def main(argv=None) -> None:
            "published": published, "ledger": summary}  # fmt: skip
     RUN.write_text(json.dumps(run, indent=1), encoding="utf-8")
     log.info("Done: %s, %d predictions published", version, published["n_predictions"])
+    readme_sync.sync()  # never raises
 
 
 if __name__ == "__main__":

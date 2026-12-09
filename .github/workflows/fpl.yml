@@ -54,6 +54,9 @@ jobs:
       - name: Score predictions against results
         run: python -m modelling.match.scoreboard --download
 
+      - name: Refresh the README
+        run: python -m serving.readme_sync
+
       - name: Commit if anything changed
         run: |
           git config user.name "github-actions[bot]"

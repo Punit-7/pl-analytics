@@ -17,6 +17,7 @@ from data.common.config import Settings, load_settings
 from data.common.db import make_engine
 from data.common.logging_setup import setup_logging
 from data.ingest import football_data, understat
+from serving import readme_sync
 
 log = logging.getLogger("data.pipeline")
 
@@ -110,6 +111,7 @@ def main(argv=None) -> int:
         build_warehouse.publish(s, engine)
         build_warehouse.export_marts(s, engine)
         status = "success"
+        readme_sync.sync()  # never raises
     except Exception as exc:
         error = f"{type(exc).__name__}: {exc}"
         log.exception("Run %s failed", run_id)

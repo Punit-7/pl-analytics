@@ -4,7 +4,9 @@ Every Premier League match since 1993/94, loaded by a tested Python pipeline int
 
 ![League table page](docs/league_table.png)
 
+<!-- dashboard:start -->
 *Screenshots are exported from `analytics/pl_stats_hub.pdf`; data as of 9 December 2026.*
+<!-- dashboard:end -->
 
 ## What it shows
 
@@ -72,21 +74,23 @@ Lower is better. The low-score correction made no measurable difference here: pl
 
 ### Season simulation
 
+<!-- season-sim:start -->
 10,000 simulated seasons, as of 9 December 2026 (14 matches played by each team):
 
 | Team | Expected points | Title | Top four | Relegation |
 |---|---|---|---|---|
-| Arsenal | 80.9 | 79.0% | 99.6% | 0.0% |
+| Arsenal | 80.9 | 79.0% | 99.7% | 0.0% |
 | Man City | 73.0 | 16.9% | 93.7% | 0.0% |
 | Liverpool | 65.6 | 2.2% | 62.1% | 0.0% |
 | Brighton | 63.3 | 1.0% | 50.1% | 0.0% |
 | Brentford | 60.7 | 0.4% | 32.4% | 0.0% |
 | … | | | | |
-| Tottenham | 47.9 | 0.0% | 0.6% | 2.2% |
 | Coventry | 35.0 | 0.0% | 0.0% | 62.3% |
+| Crystal Palace | 33.4 | 0.0% | 0.0% | 69.7% |
 | Ipswich | 29.4 | 0.0% | 0.0% | 90.4% |
+<!-- season-sim:end -->
 
-Promoted teams (Hull, Coventry) are rated on only 14 matches, so their numbers are overconfident; see Limits.
+Promoted teams (Hull, Coventry) are rated on only the matches played so far, so their numbers are overconfident; see Limits.
 
 Each week's predictions are written to the `predictions` schema and committed to `modelling/predictions/` at least a day before kick-off. A ledger then scores each match's first prediction against the result and the closing odds (`modelling/ledger/`).
 
