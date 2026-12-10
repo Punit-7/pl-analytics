@@ -75,18 +75,18 @@ Lower is better. The low-score correction made no measurable difference here: pl
 ### Season simulation
 
 <!-- season-sim:start -->
-10,000 simulated seasons, as of 9 December 2026 (14 matches played by each team):
+10,000 simulated seasons, as of 10 December 2026 (14 matches played by each team):
 
 | Team | Expected points | Title | Top four | Relegation |
 |---|---|---|---|---|
-| Arsenal | 80.9 | 79.0% | 99.7% | 0.0% |
-| Man City | 73.0 | 16.9% | 93.7% | 0.0% |
+| Arsenal | 81.0 | 79.0% | 99.6% | 0.0% |
+| Man City | 73.1 | 16.8% | 93.6% | 0.0% |
 | Liverpool | 65.6 | 2.2% | 62.1% | 0.0% |
-| Brighton | 63.3 | 1.0% | 50.1% | 0.0% |
-| Brentford | 60.7 | 0.4% | 32.4% | 0.0% |
+| Brighton | 63.4 | 1.1% | 50.2% | 0.0% |
+| Brentford | 60.7 | 0.4% | 32.3% | 0.0% |
 | … | | | | |
-| Coventry | 35.0 | 0.0% | 0.0% | 62.3% |
-| Crystal Palace | 33.4 | 0.0% | 0.0% | 69.7% |
+| Coventry | 35.0 | 0.0% | 0.0% | 62.1% |
+| Crystal Palace | 33.4 | 0.0% | 0.0% | 69.5% |
 | Ipswich | 29.4 | 0.0% | 0.0% | 90.4% |
 <!-- season-sim:end -->
 
@@ -335,17 +335,17 @@ Latest weekly run (updated by the weekly job):
 <!-- status:start -->
 | Item | Value |
 | --- | --- |
-| Live model | `dc-2026-12-04-78dd3802` |
-| Trained on results up to | 2026-12-02 |
-| Data | 2029 matches, latest 2 days old |
-| Predictions published | 251 |
-| Gate | gain 0.0002 is below the required 0.001 |
-| Matches scored so far | 79 |
-| Model RPS | 0.2145 |
-| Bookmaker RPS | 0.2064 |
-| Gap to bookmaker (lower is better) | 0.0081 |
-| Headline picks correct | 0.519 |
-| Calibration error | 0.0317 |
+| Live model | `dc-2026-12-10-78dd3802` |
+| Trained on results up to | 2026-12-06 |
+| Data | 2040 matches, latest 4 days old |
+| Predictions published | 240 |
+| Gate | gain 0.0000 is below the required 0.001 |
+| Matches scored so far | 90 |
+| Model RPS | 0.212 |
+| Bookmaker RPS | 0.2097 |
+| Gap to bookmaker (lower is better) | 0.0023 |
+| Headline picks correct | 0.4778 |
+| Calibration error | 0.0471 |
 <!-- status:end -->
 
 ```
