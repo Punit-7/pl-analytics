@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-09T07:46:31+00:00",
+ "run_at": "2026-12-10T23:02:38+00:00",
  "data": {
   "season": "2026/27",
-  "n_matches": 12844,
+  "n_matches": 2040,
   "n_current_season": 140,
   "latest_match_date": "2026-12-06",
-  "days_since_latest": 3,
+  "days_since_latest": 4,
   "stale": false
  },
  "model": {
-  "model_version": "dc-2026-12-09-78dd3802",
-  "fitted_on": "2026-12-09",
+  "model_version": "dc-2026-12-10-78dd3802",
+  "fitted_on": "2026-12-10",
   "trained_through": "2026-12-06",
   "config": {
    "dc_xi": 0.0019,
@@ -24,15 +24,15 @@
   "promoted": false,
   "reason": "gain 0.0000 is below the required 0.001",
   "n_matches": 300,
-  "champion_rps": 0.21326,
+  "champion_rps": 0.21325,
   "challenger_rps": 0.21324,
-  "gain": 2e-05,
+  "gain": 1e-05,
   "gain_low_95": -0.00151,
-  "gain_high_95": 0.00147
+  "gain_high_95": 0.00146
  },
  "published": {
   "n_predictions": 240,
-  "stamp": "20261209T074631Z",
+  "stamp": "20261210T230238Z",
   "folder": "2026-27"
  },
  "ledger": {
