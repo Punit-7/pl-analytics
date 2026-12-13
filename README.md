@@ -157,7 +157,7 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-12-12. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-13. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -204,14 +204,12 @@ This round: model 0.1818, baseline 0.1999, closing odds 0.2410. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
+Waiting for a result: Fulham v Brentford (Sat 12 Dec), Ipswich v Newcastle (Sat 12 Dec), Liverpool v Leeds (Sat 12 Dec), Man City v Chelsea (Sat 12 Dec).
+
 **Next round: GW 15**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Sat 12 Dec | Fulham v Brentford | 34% / 28% / 38% | Away | 1–1 | 1.3 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 12 Dec | Ipswich v Newcastle | 17% / 21% / 62% | Away | 1–2 | 1.2 – 2.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 12 Dec | Liverpool v Leeds | 52% / 26% / 22% | Home | 1–1 | 1.8 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 12 Dec | Man City v Chelsea | 64% / 21% / 16% | Home | 2–1 | 2.3 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 13 Dec | Arsenal v Bournemouth | 63% / 24% / 13% | Home | 2–0 | 1.9 – 0.8 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 13 Dec | Brighton v Everton | 47% / 29% / 24% | Home | 1–1 | 1.5 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 13 Dec | Coventry v Aston Villa | 5% / 24% / 71% | Away | 0–1 | 0.3 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
