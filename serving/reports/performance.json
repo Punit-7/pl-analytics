@@ -1,21 +1,21 @@
 {
  "level": "green",
- "n_matches": 90,
+ "n_matches": 100,
  "checks": [
   {
    "name": "vs_baseline",
    "level": "green",
    "reason": "the model beats the freq baseline",
-   "value": -0.0104,
-   "low_95": -0.0329,
-   "high_95": 0.0119
+   "value": -0.0158,
+   "low_95": -0.0373,
+   "high_95": 0.0067
   },
   {
    "name": "vs_bookmaker",
    "level": "green",
-   "reason": "gap 0.0023; the limit is 0.02",
-   "value": 0.0023,
-   "n": 90
+   "reason": "gap -0.0021; the limit is 0.02",
+   "value": -0.0021,
+   "n": 100
   },
   {
    "name": "calibration",
@@ -25,6 +25,6 @@
   }
  ],
  "first_match": "2026-10-10",
- "last_match": "2026-12-06",
- "run_at": "2026-12-10T23:02:38+00:00"
+ "last_match": "2026-12-14",
+ "run_at": "2026-12-17T13:24:29+00:00"
 }
