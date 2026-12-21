@@ -157,7 +157,7 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-12-20. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-21. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -205,16 +205,12 @@ This round: model 0.1569, baseline 0.2257, closing odds 0.2033. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
-Waiting for a result: Bournemouth v Coventry (Sat 19 Dec), Brentford v Newcastle (Sat 19 Dec), Leeds v Fulham (Sat 19 Dec), Liverpool v Tottenham (Sat 19 Dec), Man City v Hull (Sat 19 Dec).
+Waiting for a result: Bournemouth v Coventry (Sat 19 Dec), Brentford v Newcastle (Sat 19 Dec), Leeds v Fulham (Sat 19 Dec), Liverpool v Tottenham (Sat 19 Dec), Man City v Hull (Sat 19 Dec), Arsenal v Man United (Sun 20 Dec), Brighton v Ipswich (Sun 20 Dec), Nott'm Forest v Everton (Sun 20 Dec), Sunderland v Crystal Palace (Sun 20 Dec).
 
 **Next round: GW 16**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Sun 20 Dec | Arsenal v Man United | 62% / 24% / 14% | Home | 2–0 | 1.9 – 0.8 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sun 20 Dec | Brighton v Ipswich | 75% / 16% / 9% | Home | 2–0 | 2.7 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sun 20 Dec | Nott'm Forest v Everton | 39% / 32% / 29% | Home | 1–1 | 1.2 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sun 20 Dec | Sunderland v Crystal Palace | 40% / 30% / 29% | Home | 1–1 | 1.3 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Mon 21 Dec | Chelsea v Aston Villa | 45% / 25% / 30% | Home | 1–1 | 1.8 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 <!-- scoreboard:end -->
 
