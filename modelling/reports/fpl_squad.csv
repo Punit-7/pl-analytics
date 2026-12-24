@@ -5,7 +5,7 @@ gameweek,id,name,club,position,price,next_points,horizon_points,start,captain,vi
 17,68,Tavernier,BOU,MID,6.8,3.84,20.85,False,False,False,2,True,['TOT (A)']
 17,115,De Cuyper,BHA,DEF,5.4,4.61,23.0,True,False,False,0,False,['FUL (A)']
 17,124,Groß,BHA,MID,6.2,4.25,22.16,True,False,False,0,False,['FUL (A)']
-17,40,Rogers,CHE,MID,7.8,5.34,24.71,True,True,False,0,False,['COV (A)']
+17,40,Rogers,CHE,MID,7.8,5.35,24.72,True,True,False,0,False,['COV (A)']
 17,249,Barry,EVE,FWD,5.7,4.12,20.28,True,False,False,0,False,['SUN (H)']
 17,250,Leno,FUL,GKP,4.5,2.52,12.41,False,False,False,1,False,['BHA (H)']
 17,279,Ajayi,HUL,DEF,4.2,3.47,18.26,True,False,False,0,False,['LIV (H)']
