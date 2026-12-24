@@ -1,10 +1,10 @@
 {
- "n_scored": 100,
- "model_rps": 0.2069,
- "pick_accuracy": 0.49,
- "calibration_error": 0.0471,
- "n_with_odds": 100,
- "model_rps_on_odds_matches": 0.2069,
- "book_rps": 0.209,
- "rps_gap_to_book": -0.0021
+ "n_scored": 110,
+ "model_rps": 0.2051,
+ "pick_accuracy": 0.5,
+ "calibration_error": 0.046,
+ "n_with_odds": 110,
+ "model_rps_on_odds_matches": 0.2051,
+ "book_rps": 0.206,
+ "rps_gap_to_book": -0.0009
 }
