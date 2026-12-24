@@ -3,19 +3,19 @@
  "current_matches": 150,
  "columns": {
   "home_goals": {
-   "psi": 0.0586,
+   "psi": 0.0399,
    "alert": false
   },
   "away_goals": {
-   "psi": 0.0097,
+   "psi": 0.0036,
    "alert": false
   },
   "total_goals": {
-   "psi": 0.0322,
+   "psi": 0.0365,
    "alert": false
   },
   "result": {
-   "psi": 0.0123,
+   "psi": 0.0142,
    "alert": false
   }
  }
