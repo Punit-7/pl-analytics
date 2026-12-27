@@ -1,4 +1,4 @@
-_Updated 2026-12-26. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-27. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -47,17 +47,12 @@ This round: model 0.1879, baseline 0.2221, closing odds 0.1757. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
+Waiting for a result: Aston Villa v Leeds (Sat 26 Dec), Everton v Sunderland (Sat 26 Dec), Fulham v Brighton (Sat 26 Dec), Hull v Liverpool (Sat 26 Dec), Ipswich v Brentford (Sat 26 Dec), Newcastle v Man City (Sat 26 Dec), Tottenham v Bournemouth (Sat 26 Dec).
+
 **Next round: GW 17**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Sat 26 Dec | Aston Villa v Leeds | 41% / 29% / 30% | Home | 1–1 | 1.4 – 1.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Everton v Sunderland | 41% / 32% / 26% | Home | 1–1 | 1.2 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Fulham v Brighton | 32% / 28% / 40% | Away | 1–1 | 1.3 – 1.5 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Hull v Liverpool | 36% / 32% / 31% | Home | 1–1 | 1.1 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Ipswich v Brentford | 17% / 21% / 62% | Away | 1–2 | 1.1 – 2.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Newcastle v Man City | 23% / 24% / 53% | Away | 1–1 | 1.3 – 2.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Sat 26 Dec | Tottenham v Bournemouth | 32% / 27% / 41% | Away | 1–1 | 1.4 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 27 Dec | Coventry v Chelsea | 5% / 21% / 75% | Away | 0–1 | 0.3 – 1.8 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 27 Dec | Crystal Palace v Arsenal | 14% / 26% / 60% | Away | 0–1 | 0.7 – 1.7 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sun 27 Dec | Man United v Nott'm Forest | 47% / 27% / 26% | Home | 1–1 | 1.6 – 1.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
