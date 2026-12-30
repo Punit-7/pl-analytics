@@ -157,7 +157,7 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-12-29. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-30. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -207,13 +207,12 @@ This round: model 0.1983, baseline 0.2366, closing odds 0.2001. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
+Waiting for a result: Everton v Man City (Tue 29 Dec), Hull v Leeds (Tue 29 Dec), Tottenham v Brighton (Tue 29 Dec).
+
 **Next round: GW 18**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Tue 29 Dec | Everton v Man City | 20% / 28% / 52% | Away | 1–1 | 0.9 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Tue 29 Dec | Hull v Leeds | 44% / 34% / 23% | Home | 0–0 | 1.2 – 0.8 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Tue 29 Dec | Tottenham v Brighton | 29% / 26% / 45% | Away | 1–1 | 1.3 – 1.7 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Wed 30 Dec | Aston Villa v Liverpool | 32% / 26% / 42% | Away | 1–1 | 1.4 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Wed 30 Dec | Coventry v Brentford | 5% / 22% / 73% | Away | 0–1 | 0.3 – 1.7 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Wed 30 Dec | Crystal Palace v Bournemouth | 33% / 28% / 39% | Away | 1–1 | 1.3 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
