@@ -75,19 +75,19 @@ Lower is better. The low-score correction made no measurable difference here: pl
 ### Season simulation
 
 <!-- season-sim:start -->
-10,000 simulated seasons, as of 24 December 2026 (18 matches played by each team):
+10,000 simulated seasons, as of 31 December 2026 (18 matches played by each team):
 
 | Team | Expected points | Title | Top four | Relegation |
 |---|---|---|---|---|
-| Arsenal | 82.9 | 86.5% | 99.8% | 0.0% |
-| Man City | 73.0 | 10.7% | 92.8% | 0.0% |
-| Brighton | 66.1 | 1.4% | 63.9% | 0.0% |
-| Liverpool | 65.9 | 1.1% | 58.2% | 0.0% |
-| Brentford | 60.3 | 0.2% | 23.9% | 0.0% |
+| Arsenal | 82.8 | 84.9% | 99.8% | 0.0% |
+| Man City | 73.6 | 11.0% | 93.3% | 0.0% |
+| Liverpool | 68.3 | 1.9% | 71.2% | 0.0% |
+| Brighton | 67.7 | 1.9% | 70.3% | 0.0% |
+| Leeds | 61.2 | 0.1% | 21.6% | 0.0% |
 | … | | | | |
-| Crystal Palace | 35.3 | 0.0% | 0.0% | 47.4% |
-| Coventry | 31.3 | 0.0% | 0.0% | 79.4% |
-| Ipswich | 26.1 | 0.0% | 0.0% | 95.9% |
+| Crystal Palace | 34.5 | 0.0% | 0.0% | 51.2% |
+| Coventry | 29.0 | 0.0% | 0.0% | 89.1% |
+| Ipswich | 25.2 | 0.0% | 0.0% | 97.5% |
 <!-- season-sim:end -->
 
 Promoted teams (Hull, Coventry) are rated on only the matches played so far, so their numbers are overconfident; see Limits.
@@ -339,17 +339,17 @@ Latest weekly run (updated by the weekly job):
 <!-- status:start -->
 | Item | Value |
 | --- | --- |
-| Live model | `dc-2026-12-24-78dd3802` |
-| Trained on results up to | 2026-12-21 |
-| Data | 2060 matches, latest 3 days old |
-| Predictions published | 220 |
-| Gate | gain -0.0003 is below the required 0.001 |
-| Matches scored so far | 110 |
-| Model RPS | 0.2051 |
-| Bookmaker RPS | 0.206 |
-| Gap to bookmaker (lower is better) | -0.0009 |
-| Headline picks correct | 0.5 |
-| Calibration error | 0.046 |
+| Live model | `dc-2026-12-31-78dd3802` |
+| Trained on results up to | 2026-12-30 |
+| Data | 2080 matches, latest 1 days old |
+| Predictions published | 200 |
+| Gate | gain -0.0005 is below the required 0.001 |
+| Matches scored so far | 130 |
+| Model RPS | 0.203 |
+| Bookmaker RPS | 0.2011 |
+| Gap to bookmaker (lower is better) | 0.0019 |
+| Headline picks correct | 0.5077 |
+| Calibration error | 0.0442 |
 <!-- status:end -->
 
 ```

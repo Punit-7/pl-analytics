@@ -6,25 +6,25 @@
    "name": "vs_baseline",
    "level": "green",
    "reason": "the model beats the freq baseline",
-   "value": -0.0237,
-   "low_95": -0.0425,
-   "high_95": -0.0045
+   "value": -0.029,
+   "low_95": -0.0481,
+   "high_95": -0.0092
   },
   {
    "name": "vs_bookmaker",
    "level": "green",
-   "reason": "gap -0.0059; the limit is 0.02",
-   "value": -0.0059,
+   "reason": "gap -0.0073; the limit is 0.02",
+   "value": -0.0073,
    "n": 100
   },
   {
    "name": "calibration",
    "level": "green",
-   "value": 0.0501,
-   "reason": "error 0.0501; the limit is 0.08"
+   "value": 0.0514,
+   "reason": "error 0.0514; the limit is 0.08"
   }
  ],
- "first_match": "2026-10-17",
- "last_match": "2026-12-21",
- "run_at": "2026-12-24T14:03:52+00:00"
+ "first_match": "2026-10-31",
+ "last_match": "2026-12-30",
+ "run_at": "2026-12-31T14:43:24+00:00"
 }
