@@ -75,7 +75,7 @@ Lower is better. The low-score correction made no measurable difference here: pl
 ### Season simulation
 
 <!-- season-sim:start -->
-10,000 simulated seasons, as of 24 December 2026 (17 matches played by each team):
+10,000 simulated seasons, as of 24 December 2026 (18 matches played by each team):
 
 | Team | Expected points | Title | Top four | Relegation |
 |---|---|---|---|---|
@@ -157,43 +157,44 @@ Set `team_id` in `config.toml` to plan transfers for your own team; the three pl
 ## Match predictions against results (updated daily)
 
 <!-- scoreboard:start -->
-_Updated 2026-12-30. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2026-12-31. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
 | Forecaster | Matches | Mean RPS | Picks right |
 |---|---|---|---|
-| Dixon–Coles (this model) | 120 | 0.2092 | 61 of 120 (51%) |
-| League frequencies (baseline) | 120 | 0.2233 | 54 of 120 (45%) |
-| Bookmakers' closing odds | 120 | 0.2055 | 59 of 120 (49%) |
+| Dixon–Coles (this model) | 130 | 0.2059 | 67 of 130 (52%) |
+| League frequencies (baseline) | 130 | 0.2260 | 55 of 130 (42%) |
+| Bookmakers' closing odds | 130 | 0.2011 | 66 of 130 (51%) |
 
-Model minus baseline: -0.0141 (95% interval -0.0371 to +0.0096) on 120 matches: no clear difference yet.
+Model minus baseline: -0.0200 (95% interval -0.0413 to +0.0025) on 130 matches: no clear difference yet.
 
-Model minus closing odds: +0.0037 (95% interval -0.0146 to +0.0223) on 120 matches: no clear difference yet. The model's RPS on these 120 matches is 0.2092.
+Model minus closing odds: +0.0048 (95% interval -0.0123 to +0.0228) on 130 matches: no clear difference yet. The model's RPS on these 130 matches is 0.2059.
 
 ![Mean RPS after each round](modelling/reports/scoreboard.svg)
 
-**Latest round: GW 17**
+**Latest round: GW 18**
 
 | Date | Match | Home / Draw / Away | Pick | Score | Pick right? | RPS model | RPS odds |
 |---|---|---|---|---|---|---|---|
-| Sat 26 Dec | Aston Villa v Leeds | 41% / 29% / 30% | Home | 2–0 | ✓ | 0.219 | 0.194 |
-| Sat 26 Dec | Everton v Sunderland | 41% / 32% / 26% | Home | 0–2 | ✗ | 0.359 | 0.459 |
-| Sat 26 Dec | Fulham v Brighton | 32% / 28% / 40% | Away | 0–4 | ✓ | 0.232 | 0.120 |
-| Sat 26 Dec | Hull v Liverpool | 36% / 32% / 31% | Home | 1–1 | ✗ | 0.115 | 0.194 |
-| Sat 26 Dec | Ipswich v Brentford | 17% / 21% / 62% | Away | 0–0 | ✗ | 0.205 | 0.180 |
-| Sat 26 Dec | Newcastle v Man City | 23% / 24% / 53% | Away | 1–2 | ✓ | 0.139 | 0.159 |
-| Sat 26 Dec | Tottenham v Bournemouth | 32% / 27% / 41% | Away | 1–0 | ✗ | 0.315 | 0.202 |
-| Sun 27 Dec | Coventry v Chelsea | 5% / 21% / 75% | Away | 1–3 | ✓ | 0.033 | 0.094 |
-| Sun 27 Dec | Crystal Palace v Arsenal | 14% / 26% / 60% | Away | 1–1 | ✗ | 0.191 | 0.232 |
-| Sun 27 Dec | Man United v Nott'm Forest | 47% / 27% / 26% | Home | 2–0 | ✓ | 0.177 | 0.168 |
+| Tue 29 Dec | Everton v Man City | 20% / 28% / 52% | Away | 0–0 | ✗ | 0.156 | 0.200 |
+| Tue 29 Dec | Hull v Leeds | 44% / 34% / 23% | Home | 0–5 | ✗ | 0.393 | 0.133 |
+| Tue 29 Dec | Tottenham v Brighton | 29% / 26% / 45% | Away | 1–1 | ✗ | 0.143 | 0.135 |
+| Wed 30 Dec | Aston Villa v Liverpool | 32% / 26% / 42% | Away | 2–5 | ✓ | 0.222 | 0.262 |
+| Wed 30 Dec | Coventry v Brentford | 5% / 22% / 73% | Away | 1–3 | ✓ | 0.038 | 0.134 |
+| Wed 30 Dec | Crystal Palace v Bournemouth | 33% / 28% / 39% | Away | 0–2 | ✓ | 0.240 | 0.190 |
+| Wed 30 Dec | Fulham v Arsenal | 16% / 27% / 57% | Away | 1–2 | ✓ | 0.105 | 0.085 |
+| Wed 30 Dec | Ipswich v Chelsea | 17% / 20% / 63% | Away | 0–4 | ✓ | 0.083 | 0.116 |
+| Wed 30 Dec | Man United v Sunderland | 50% / 27% / 23% | Home | 2–0 | ✓ | 0.149 | 0.079 |
+| Wed 30 Dec | Newcastle v Nott'm Forest | 46% / 27% / 27% | Home | 2–2 | ✗ | 0.143 | 0.150 |
 
-This round: model 0.1983, baseline 0.2366, closing odds 0.2001. One round is about 10 matches, too few to judge a model; the season figures above are the ones to compare.
+This round: model 0.1672, baseline 0.2579, closing odds 0.1483. One round is about 10 matches, too few to judge a model; the season figures above are the ones to compare.
 
 **Every round**
 
 | Round | Dates | Matches | Model RPS | Baseline RPS | Odds RPS | Model picks right |
 |---|---|---|---|---|---|---|
+| GW 18 | Tue 29 Dec – Wed 30 Dec | 10 | 0.1672 | 0.2579 | 0.1483 | 6 of 10 |
 | GW 17 | Sat 26 Dec – Sun 27 Dec | 10 | 0.1983 | 0.2366 | 0.2001 | 5 of 10 |
 | GW 16 | Sat 19 Dec – Mon 21 Dec | 10 | 0.1879 | 0.2221 | 0.1757 | 6 of 10 |
 | GW 15 | Sat 12 Dec – Mon 14 Dec | 10 | 0.1569 | 0.2257 | 0.2033 | 6 of 10 |
@@ -207,19 +208,20 @@ This round: model 0.1983, baseline 0.2366, closing odds 0.2001. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
-Waiting for a result: Everton v Man City (Tue 29 Dec), Hull v Leeds (Tue 29 Dec), Tottenham v Brighton (Tue 29 Dec).
-
-**Next round: GW 18**
+**Next round: GW 19**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Wed 30 Dec | Aston Villa v Liverpool | 32% / 26% / 42% | Away | 1–1 | 1.4 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Coventry v Brentford | 5% / 22% / 73% | Away | 0–1 | 0.3 – 1.7 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Crystal Palace v Bournemouth | 33% / 28% / 39% | Away | 1–1 | 1.3 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Fulham v Arsenal | 16% / 27% / 57% | Away | 0–1 | 0.8 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Ipswich v Chelsea | 17% / 20% / 63% | Away | 1–2 | 1.2 – 2.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Man United v Sunderland | 50% / 27% / 23% | Home | 1–1 | 1.7 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
-| Wed 30 Dec | Newcastle v Nott'm Forest | 46% / 27% / 27% | Home | 1–1 | 1.7 – 1.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Fri 1 Jan | Leeds v Everton | 41% / 32% / 27% | Home | 1–1 | 1.2 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Arsenal v Ipswich | 86% / 10% / 3% | Home | 3–0 | 3.1 – 0.5 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Bournemouth v Aston Villa | 43% / 27% / 30% | Home | 1–1 | 1.6 – 1.3 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Brentford v Crystal Palace | 52% / 26% / 22% | Home | 1–1 | 1.8 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Brighton v Man United | 44% / 26% / 30% | Home | 1–1 | 1.7 – 1.4 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Liverpool v Coventry | 85% / 13% / 2% | Home | 2–0 | 2.3 – 0.2 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Nott'm Forest v Fulham | 42% / 30% / 28% | Home | 1–1 | 1.4 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sat 2 Jan | Sunderland v Hull | 25% / 35% / 40% | Away | 0–0 | 0.8 – 1.0 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sun 3 Jan | Chelsea v Newcastle | 45% / 24% / 31% | Home | 1–1 | 1.9 – 1.6 | 2026-10-09 11:39 | 2026-10-09 11:47 |
+| Sun 3 Jan | Man City v Tottenham | 73% / 17% / 10% | Home | 2–0 | 2.5 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 <!-- scoreboard:end -->
 
 ## P3 — Match report entity extraction
