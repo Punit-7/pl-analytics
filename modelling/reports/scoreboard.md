@@ -1,4 +1,4 @@
-_Updated 2027-01-01. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
+_Updated 2027-01-02. Only each match's first prediction counts. It must be made before match day and committed to Git before match day. Results and closing odds: football-data.co.uk. RPS (ranked probability score): 0 is a perfect forecast; lower is better._
 
 **Season so far**
 
@@ -49,11 +49,12 @@ This round: model 0.1672, baseline 0.2579, closing odds 0.1483. One round is abo
 | GW 7 | Sat 17 Oct – Mon 19 Oct | 10 | 0.1903 | 0.2508 | 0.1496 | 7 of 10 |
 | GW 6 | Sat 10 Oct – Mon 12 Oct | 10 | 0.2567 | 0.2146 | 0.2073 | 5 of 10 |
 
+Waiting for a result: Leeds v Everton (Fri 1 Jan).
+
 **Next round: GW 19**
 
 | Date | Match | Home / Draw / Away | Pick | Most likely score | Expected goals | Made (UTC) | In Git (UTC) |
 |---|---|---|---|---|---|---|---|
-| Fri 1 Jan | Leeds v Everton | 41% / 32% / 27% | Home | 1–1 | 1.2 – 0.9 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sat 2 Jan | Arsenal v Ipswich | 86% / 10% / 3% | Home | 3–0 | 3.1 – 0.5 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sat 2 Jan | Bournemouth v Aston Villa | 43% / 27% / 30% | Home | 1–1 | 1.6 – 1.3 | 2026-10-09 11:39 | 2026-10-09 11:47 |
 | Sat 2 Jan | Brentford v Crystal Palace | 52% / 26% / 22% | Home | 1–1 | 1.8 – 1.1 | 2026-10-09 11:39 | 2026-10-09 11:47 |
